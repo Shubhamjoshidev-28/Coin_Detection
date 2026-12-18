@@ -1,0 +1,11 @@
+path: E:/coin_Yolo/dataset
+train: images/train
+val: images/val
+
+# Match the exact line order (0, 1, 2, 3...) from your exported classes.txt
+names:
+  0: 1
+  1: 10
+  2: 2
+  3: 20
+  4: coin
